@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="26" viewBox="0 0 620 26" fill="none" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">
+<style>
+.e-f{fill:#24292f}.u-s{stroke:#d0d7de}
+@media(prefers-color-scheme:dark){
+.e-f{fill:#f0f6fc}.u-s{stroke:#30363d}
+}
+</style>
+<text x="0" y="18" class="e-f" font-size="16" font-weight="600">stack</text>
+<line x1="66" y1="12.5" x2="620" y2="12.5" class="u-s" stroke-width="1"/>
+</svg>

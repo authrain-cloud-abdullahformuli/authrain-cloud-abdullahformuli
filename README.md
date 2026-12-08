@@ -45,7 +45,3 @@ with custom ranking, tokenization, and multi-node query execution.
 **[autonomous-search-agent-rag](https://github.com/authrain-cloud-abdullahformuli/autonomous-search-agent-rag)** &nbsp;·&nbsp; <samp>python, agentic-rag, search</samp><br>
 Self-directed autonomous search & research agent with iterative query reformulation<br>
 and hallucination-resistant grounding.
-
-**[jobify](https://github.com/authrain-cloud-abdullahformuli/jobify)** &nbsp;·&nbsp; <samp>typescript, node, multi-agent</samp><br>
-Open-source autonomous job search pipeline. Zero-token ATS scanner, multi-dimensional<br>
-scoring, resume tailoring, and automated workflow tracking.
